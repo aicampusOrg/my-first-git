@@ -1,2 +1,1 @@
-title=base
-nkeep=1
+title=local
