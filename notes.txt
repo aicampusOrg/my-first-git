@@ -1,3 +1,4 @@
 title=local
 title=web
 keep=1
+로컬 notes.txt 수정
